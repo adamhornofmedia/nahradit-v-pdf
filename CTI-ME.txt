@@ -1,0 +1,28 @@
+NAHRADIT V PDF
+Nahradí v PDF zadaný text jiným textem.
+
+Potřebuješ Mac s Apple Silicon (M1 a novější) a macOS 11 nebo novější.
+Nic dalšího se neinstaluje.
+
+INSTALACE
+1. Přetáhni „Nahradit v PDF.app“ do složky Aplikace.
+2. Otevři ji. macOS ji napoprvé zablokuje, protože není podepsaná u Applu.
+3. Otevři Nastavení systému > Soukromí a zabezpečení, sjeď dolů
+   a u aplikace klikni na „Přesto otevřít“. Stačí to udělat jednou.
+   (Na macOS 14 a starším stačí na aplikaci kliknout pravým tlačítkem
+   a zvolit Otevřít.)
+
+POUŽITÍ
+Spusť aplikaci a vyber PDF, nebo PDF přetáhni na její ikonu.
+Původní soubor zůstane beze změny, pokud ho sám nepřepíšeš při ukládání.
+
+OMEZENÍ
+- Nenajde text v naskenovaném PDF ani text rozdělený na dva řádky.
+- Text od nálezu do konce řádku se přepíše písmem Arial.
+- Delší náhrada se nezalomí a může přetéct přes okraj.
+
+LICENCE
+GNU AGPL v3. Text licence (COPYING) a zdrojový kód jsou ve složce
+zdrojovy-kod. Aplikace používá PyMuPDF 1.26.5 a MuPDF od Artifex Software:
+https://github.com/pymupdf/PyMuPDF
+Sestaveno pomocí PyInstalleru (Python 3.12) a osacompile.
